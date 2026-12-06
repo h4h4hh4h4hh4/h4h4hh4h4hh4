@@ -1,15 +1,12 @@
-### h4h4hh4h4hh4
+### Security Research & Detection Engineering
 
-DFIR, Windows endpoint forensics, RMM threat hunting, and detection engineering (Sigma / YARA).
+Independent security researcher focused on **Endpoint DFIR**, **Detection Engineering (Sigma / YARA)**, **Identity & Browser Telemetry**, and **RMM / Living-off-the-Land Abuse**.
 
-#### Projects
-- [rmm-forensics](https://github.com/h4h4hh4h4hh4/rmm-forensics) — Lightweight CLI and Python parser for modern RMM and remote-assistance forensic artifacts (Quick Assist WebView2 LevelDB & EVTX, Windows 11 PCA, Remote Utilities logs, and tunnel clients).
+#### Open-Source Tooling
+- **[rmm-forensics](https://github.com/h4h4hh4h4hh4/rmm-forensics)** — Dependency-free Python CLI and library for triaging modern Windows RMM and remote-assistance artifacts (Quick Assist WebView2 LevelDB & EVTX, Windows 11 PCA launch/exit correlation, Remote Utilities logs, and Dev/Cloudflared/Ngrok tunnels).
+- **[ext-hound](https://github.com/h4h4hh4h4hh4/ext-hound)** — Static triage toolkit for Chromium/Edge malicious extensions, `NativeMessagingHosts` persistence, and Crashpad `.dmp` exception/stack analysis via PE `.pdata` tables.
 
-#### Focus Areas
-- Windows 11 endpoint artifacts (PCA, Shellbags, Registry hives, EVTX, WebView2 LevelDB)
-- Remote Monitoring & Management (RMM) abuse and post-exploitation triage
-- Detection engineering (Sigma rules, YARA signatures, KAPE targets)
-- Browser extension and Crashpad minidump forensics
-
-#### Profiles
-- Hack The Box: `h4h4hh4h4hh4`
+#### Research Focus
+- **RMM & Initial Access Telemetry:** Forensic recovery of WebView2 LevelDB session metadata, Azure Communication Services identifiers, and Windows 11 PCA execution timelines.
+- **Browser & Identity Security:** Detection of extension-based session hijacking, WebSocket C2 channels, and user-writable native messaging bridges outside standard EDR visibility.
+- **Detection-as-Code:** High-signal Sigma rules, KAPE triage targets, and reproducible artifact schemas for enterprise SOC and DFIR pipelines.
